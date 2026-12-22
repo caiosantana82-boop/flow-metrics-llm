@@ -30,7 +30,7 @@ def fact_sheet(report: FlowReport, forecast: dict | None = None, backlog: int | 
     def rd(x, n=1):
         if x is None:
             return None
-        return int(round(x)) if n == 0 else round(x, n)
+        return round(x) if n == 0 else round(x, n)
 
     facts = {
         "itens_analisados": r.n_issues,

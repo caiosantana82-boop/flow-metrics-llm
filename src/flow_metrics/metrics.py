@@ -163,4 +163,4 @@ def monte_carlo_weeks(
             done += rng.choice(sample)
             weeks += 1
         results.append(weeks)
-    return {f"p{p}": int(math.ceil(percentile(results, p))) for p in (50, 85, 95)}
+    return {f"p{p}": math.ceil(percentile(results, p)) for p in (50, 85, 95)}
